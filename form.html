@@ -4,25 +4,61 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Form</title>
+    <style>
+        body {
+            background-color: white;
+        }
+        .hero {
+            background-color: white;
+        }
+        .about {
+            background-color: beige;
+        }
+        .hero {
+            background-color: white;
+        }
+        .about {
+            background-color: antiquewhite;
+        }
+        .hero {
+            background-color: beige;
+        }
+        
+        .about {
+            background-color: beige;
+        }
+        input {
+            background-color: aqua;
+        }
+        label {
+            background-color: aquamarine;
+        }
+        p {
+            background-color: azure;
+        }
+        textarea {
+            background-color: beige;
+        }
+    </style>
 </head>
 <body>
     <form action="">
-        <div>
+        <div class="hero">
             <label for="name">your name</label>
             <input type="text" id="name"/>
         </div>
         <br><br>
-        <div>
+        <div class="about">
             <label for="email">E-Mail:</label>
             <input type="email" id="email">
         </div>
         <br><br>
-        <div>
+        <div class="hero">
             <label for="phone number">phone number:</label>
             <input type="tel" id="phone number">
         </div>
 
-        <div>
+        <div class="about">
             <p>are you a student?</p>
             <input type="radio" name="student" value="yes">
             <label for="yes">yes</label>
@@ -32,12 +68,12 @@
 
         </div>
         <br><br>
-        <div>
+        <div class="hero">
             <input type="checkbox" id="updates">
             <label for="updates">send a weekly updates</label>
         </div>
 
-        <div>
+        <div class="about">
             <label for="message">your message</label>
             <textarea id="message"></textarea>
         </div>
